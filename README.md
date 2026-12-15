@@ -1,10 +1,14 @@
 ## Hi there! 👋
 
-<!-- Cartão 1: Linguagens mais usadas -->
-<img align="left" src="https://github-readme-stats.vercel.app/api/top-langs/?username=francesco123222&amp;theme=vue-dark&amp;show_icons=true&amp;hide_border=false&amp;layout=compact" style="max-width: 100%;">
+<!-- Cartão 1: Linguagens mais usadas --> <!-- Cartão 2: Estatísticas gerais -->
+<div align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=francesco123222&amp;theme=vue-dark&amp;show_icons=true&amp;hide_border=false&amp;layout=compact" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=francesco123222&amp;theme=vue-dark&amp;show_icons=true&amp;hide_border=false&amp;count_private=true" />
+</div>
 
-<!-- Cartão 2: Estatísticas gerais -->
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=francesco123222&amp;theme=vue-dark&amp;show_icons=true&amp;hide_border=false&amp;count_private=true" style="max-width: 100%;">
+<br/>
 
 <!-- Cartão 3: Sequência de contribuições (Streak) -->
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=francesco123222&amp;theme=vue-dark&amp;hide_border=false" style="max-width: 100%;">
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=francesco123222&amp;theme=vue-dark&amp;hide_border=false" />
+</div>
