@@ -12,3 +12,12 @@
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=francesco123222&amp;theme=vue-dark&amp;hide_border=false" />
 </div>
+
+
+## 
+<!-- COBRA -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/francesco123222/francesco123222/output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/francesco123222/francesco123222/output/snake.svg">
+  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/francesco123222/francesco123222/output/snake.svg">
+</picture>
