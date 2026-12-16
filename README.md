@@ -20,9 +20,9 @@
   <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/francesco123222/francesco123222/output/snake.svg">
 </picture>
 
+<!-- LINGUAGENS DE PROGRAMAÇÃO -->
 <div>
   <h3>TOOLS:</h3>
-<!-- LINGUAGENS DE PROGRAMAÇÃO -->
 <img src="https://skillicons.dev/icons?i=python,git,java,angular,html,css,typescript,javascript,postgres">
 </div>
 
