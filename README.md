@@ -1,4 +1,4 @@
-## Hi there! 👋
+## Hi there!👋
 
 <!-- Cartão 1: Linguagens mais usadas --> <!-- Cartão 2: Estatísticas gerais -->
 <div align="center">
@@ -13,11 +13,16 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=francesco123222&amp;theme=vue-dark&amp;hide_border=false" />
 </div>
 
-
-## 
 <!-- COBRA -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/francesco123222/francesco123222/output/snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/francesco123222/francesco123222/output/snake.svg">
   <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/francesco123222/francesco123222/output/snake.svg">
 </picture>
+
+<div>
+  <h3>TOOLS:</h3>
+<!-- LINGUAGENS DE PROGRAMAÇÃO -->
+<img src="https://skillicons.dev/icons?i=python,git,java,angular,html,css,typescript,javascript,postgres">
+</div>
+
