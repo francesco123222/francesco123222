@@ -2,8 +2,8 @@
 
 <!-- Cartão 1: Linguagens mais usadas --> <!-- Cartão 2: Estatísticas gerais -->
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=francesco123222&amp;theme=vue-dark&amp;show_icons=true&amp;hide_border=false&amp;layout=compact" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=francesco123222&amp;theme=vue-dark&amp;show_icons=true&amp;hide_border=false&amp;count_private=true" />
+  <img height="180em" src="https://github-readme-stats-olive-seven-33.vercel.app/api/top-langs/?username=francesco123222&amp;theme=vue-dark&amp;show_icons=true&amp;hide_border=false&amp;layout=compact" />
+  <img height="180em" src="https://github-readme-stats-olive-seven-33.vercel.app/api?username=francesco123222&amp;theme=vue-dark&amp;show_icons=true&amp;hide_border=false&amp;count_private=true" />
 </div>
 
 <br/>
@@ -26,3 +26,4 @@
 <img src="https://skillicons.dev/icons?i=python,git,java,angular,html,css,typescript,javascript,postgres">
 </div>
 
+https://github-readme-stats-olive-seven-33.vercel.app/api?username=francesco123222
