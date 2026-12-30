@@ -25,5 +25,3 @@
   <h3>TOOLS:</h3>
 <img src="https://skillicons.dev/icons?i=python,git,java,angular,html,css,typescript,javascript,postgres">
 </div>
-
-https://github-readme-stats-olive-seven-33.vercel.app/api?username=francesco123222
